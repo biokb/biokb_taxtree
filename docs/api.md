@@ -4,20 +4,20 @@
 
 ::: biokb_taxtree.import_data
 
-## biokb_taxtree.create_ttls
+## biokb_taxtree.create_turtles
 
-::: biokb_taxtree.create_ttls
+::: biokb_taxtree.create_turtles
 
-## biokb_taxtree.import_ttls
-::: biokb_taxtree.import_ttls
+## biokb_taxtree.import_neo4j
+::: biokb_taxtree.import_neo4j
 
 ## Command Line Interface (CLI)
 
 ### import_data
 ::: biokb_taxtree.cli.import_data
 
-### create_ttls
-::: biokb_taxtree.cli.create_ttls
+### create_turtles
+::: biokb_taxtree.cli.create_turtles
 
 ### import_neo4j
 ::: biokb_taxtree.cli.import_neo4j

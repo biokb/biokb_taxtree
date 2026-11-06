@@ -5,8 +5,8 @@ import logging
 
 from biokb_taxtree.db import models
 from biokb_taxtree.db.manager import DbManager, get_session, import_data
-from biokb_taxtree.rdf.neo4j_importer import Neo4jImporter, import_ttls
-from biokb_taxtree.rdf.turtle import TurtleCreator, create_ttls
+from biokb_taxtree.rdf.neo4j_importer import Neo4jImporter, import_neo4j
+from biokb_taxtree.rdf.turtle import TurtleCreator, create_turtles
 
 logger = logging.getLogger(__name__)
 logger.addHandler(logging.NullHandler())
@@ -22,8 +22,8 @@ __all__ = [
     "import_data",
     "get_session",
     "Neo4jImporter",
-    "import_ttls",
+    "import_neo4j",
     "TurtleCreator",
-    "create_ttls",
+    "create_turtles",
     "models",
 ]

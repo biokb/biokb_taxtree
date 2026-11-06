@@ -182,7 +182,7 @@ async def get_report(
             tax_ids: list[int] = [
                 int(x) for x in re.findall(r"\d+", list_of_tax_ids) if x.isdigit()
             ]
-            TurtleCreator().create_ttls(start_from_tax_ids=tax_ids)
+            TurtleCreator().create_turtles(start_from_tax_ids=tax_ids)
         except Exception as e:
             logger.error(f"Error generating TTL files: {e}")
             raise HTTPException(
@@ -224,7 +224,7 @@ async def import_neo4j(
                 ),
             )
         importer = Neo4jImporter(neo4j_uri=uri, neo4j_user=user, neo4j_pwd=password)
-        importer.import_ttls()
+        importer.import_neo4j()
     except Exception as e:
         logger.error(f"Error importing data into Neo4j: {e}")
         raise HTTPException(
